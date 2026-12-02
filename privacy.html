@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Privacy policy: Badawys Downloader</title>
+<meta name="description" content="What Badawys Downloader, its browser extension and this website do with your data.">
+<link rel="canonical" href="https://badawys.com/privacy.html">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="/img/logo.svg" type="image/svg+xml">
+<link rel="icon" href="/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="/" aria-label="Badawys Downloader home">
+      <img src="/img/logo.svg" width="32" height="32" alt="">
+      <span>Badawys Downloader</span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="/#features">Features</a>
+      <a href="/#security">Security</a>
+      <a href="/#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-sm" href="/">Download</a>
+  </div>
+</header>
+
+<main id="main" class="doc">
+  <div class="wrap">
+    <h1>Privacy policy</h1>
+    <p class="updated">Effective 2 December 2026. Covers the Badawys Downloader app for Windows, its browser extension for Edge, Chrome and Brave, and this website.</p>
+
+    <p class="summary"><b>In short:</b> Badawys Downloader works on your PC. There's no account, no ads and no analytics, and we don't run any server that receives your data. The app connects only to the sites (and, for torrents, the other people) you download from, and to GitHub to check for updates.</p>
+
+    <h2>What the app connects to</h2>
+    <ul>
+      <li><b>The sites you download from.</b> The app requests the files, videos and pages you give it, the same way your browser would.</li>
+      <li><b>GitHub, for updates.</b> Once a day, if app updates are turned on, the app downloads a small signed file from GitHub to see if a new version exists. It also downloads its helper tools (yt-dlp, FFmpeg, Deno and aria2) from their official GitHub releases, and checks them for updates. GitHub sees your IP address, as with any web request; see <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>.</li>
+      <li><b>Other people, for torrents.</b> When you download a torrent, aria2 connects to other people sharing the same files, and to trackers and the DHT network. As with any torrent app, they can see your IP address. If you turn on seeding, others can download pieces from you.</li>
+    </ul>
+
+    <h2>What the browser extension uses</h2>
+    <p>The extension passes downloads from your browser to the app on the same PC, through the browser's native messaging. Nothing it reads is sent to us or to anyone else.</p>
+    <ul>
+      <li><b>Download links</b> you right-click or start in the browser, with the page you were on and the file name the site suggested.</li>
+      <li><b>Cookies for that download's site</b>, so that downloads that need you to be signed in still work. The app sends them only to that site, and drops them if the download redirects to a different site.</li>
+      <li><b>Video and stream links on the current page</b>, to list them in the toolbar popup.</li>
+      <li><b>Two settings</b> stored in the browser: whether to take over browser downloads, and whether to open magnet links in the app.</li>
+    </ul>
+    <p>The extension asks to run on all sites because downloads and magnet links can start from any page. You can turn off taking over downloads and magnet links in its toolbar popup, or remove the extension at any time.</p>
+
+    <h2>What's stored on your PC</h2>
+    <p>Your download list, settings and the helper tools are kept in <code>%LOCALAPPDATA%\BadawysDownloader</code>. Uninstalling keeps them, along with your downloaded files, in case you reinstall; delete that folder to remove them.</p>
+
+    <h2>This website</h2>
+    <p>badawys.com is hosted on GitHub Pages and uses no cookies and no analytics. To show the latest version, your browser asks GitHub's API (api.github.com) for the newest release. GitHub may log your IP address for security, as described in its privacy statement.</p>
+
+    <h2>Children</h2>
+    <p>Badawys Downloader is a general-purpose tool and doesn't knowingly collect any information from anyone, including children.</p>
+
+    <h2>Changes</h2>
+    <p>If this policy changes, the new version will be posted on this page with a new effective date.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about privacy: <a href="mailto:support@badawys.com">support@badawys.com</a>.</p>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p class="foot-brand"><img src="/img/logo.svg" width="24" height="24" alt="">Badawys Downloader</p>
+    <nav class="foot-nav" aria-label="Footer">
+      <a href="/">Home</a>
+      <a href="https://github.com/mahmoudbadawy519/badawys-downloader/releases">All releases</a>
+      <a href="mailto:support@badawys.com">support@badawys.com</a>
+    </nav>
+    <p class="copy-note">© 2026 Badawys Inc.</p>
+  </div>
+</footer>
+</body>
+</html>
